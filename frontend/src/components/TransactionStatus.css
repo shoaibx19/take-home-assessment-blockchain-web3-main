@@ -1,0 +1,90 @@
+.transaction-status {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.tx-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tx-icon {
+  font-size: 18px;
+}
+
+.tx-text {
+  flex: 1;
+  font-weight: 500;
+}
+
+.tx-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ccc;
+  border-top-color: #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.tx-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.6;
+  padding: 0 4px;
+}
+
+.tx-close:hover {
+  opacity: 1;
+}
+
+.tx-hash {
+  margin-top: 8px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.tx-hash code {
+  background: rgba(0,0,0,0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.tx-error {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #721c24;
+}
+
+/* Status Colors */
+.tx-pending {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeeba 100%);
+  border: 1px solid #ffc107;
+  color: #856404;
+}
+
+.tx-mining {
+  background: linear-gradient(135deg, #cce5ff 0%, #b8daff 100%);
+  border: 1px solid #007bff;
+  color: #004085;
+}
+
+.tx-confirmed {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  border: 1px solid #28a745;
+  color: #155724;
+}
+
+.tx-failed {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+  border: 1px solid #dc3545;
+  color: #721c24;
+}
